@@ -1,0 +1,38 @@
+version: 1
+
+# Your paper's metadata. Fill in the form below; do not add `extends:`.
+# https://scholar.nexus/oaktree-sapling/start/paper
+project:
+  id: fieldnotes-2026-rendered-diff-demo
+  title: Rise Timing of Shared Sourdough Starters
+  github: https://github.com/pollomarzo/oak-diff-demo
+  authors:
+    - name: Ada Crumb
+      orcid: 0000-0002-1825-0097
+      affiliations:
+        - Institute of Kitchen Dynamics
+      roles:
+        - conceptualization
+        - writing - original draft
+    - name: Basil Proof
+      orcid: 0000-0002-1825-0097
+      affiliations:
+        - Institute of Kitchen Dynamics
+        - Department of Applied Fermentation
+      roles:
+        - formal analysis
+        - visualization
+  keywords:
+    - fermentation
+    - demo
+  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
+  bibliography:
+    - bib.bib
+  options:
+    # written by `oak bootstrap` and `oak upgrade`.
+    # this is what tells oaktree-sapling where to look for
+    # your journal's configuration
+    oaktree-sapling:
+      version: v0.3.0-dev.15
+      edition: "2026"
+  date: 2026-12-09
