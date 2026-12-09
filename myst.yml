@@ -4,7 +4,7 @@ version: 1
 # https://scholar.nexus/oaktree-sapling/start/paper
 project:
   id: fieldnotes-2026-rendered-diff-demo
-  title: Rise Timing of Shared Sourdough Starters
+  title: Predicting When a Shared Sourdough Starter Peaks
   github: https://github.com/pollomarzo/oak-diff-demo
   authors:
     - name: Ada Crumb
@@ -22,8 +22,16 @@ project:
       roles:
         - formal analysis
         - visualization
+    - name: Clove Levain
+      orcid: 0000-0002-1825-0097
+      affiliations:
+        - Department of Applied Fermentation
+      roles:
+        - investigation
+        - writing - review & editing
   keywords:
     - fermentation
+    - sourdough
     - demo
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
