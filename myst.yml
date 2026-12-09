@@ -28,6 +28,9 @@ project:
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
     - bib.bib
+  # The README describes the demo repository; keep it off the paper's website.
+  exclude:
+    - README.md
   options:
     # written by `oak bootstrap` and `oak upgrade`.
     # this is what tells oaktree-sapling where to look for
